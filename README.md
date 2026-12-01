@@ -1,3 +1,15 @@
+<!-- archived-notice -->
+![Static Badge](https://img.shields.io/badge/ARCHIVED-red)
+
+⛔️ This repository has been archived, its code is unmaintained, and the container registry with the old images has been deleted.
+
+## About the project
+
+At the time the project was described as:
+
+> This repository used to host the docker images deployed for classes using JupyterHub.
+<!-- /archived-notice -->
+
 # Docker Images for Brown's JupyterHub
 
 ---
